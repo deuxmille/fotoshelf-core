@@ -1,38 +1,69 @@
-# fotoshelf-core
+<div align="center">
+  <img src="docs/app-icon.png" alt="FotoShelf" width="76" />
+  <h1>fotoshelf-core</h1>
+  <p><strong>Pure-Rust, zero-network, copy-only photo &amp; video organizer engine powering FotoShelf.</strong></p>
+  <p>
+    <strong>English</strong> &nbsp;|&nbsp; <a href="README.zh-CN.md"><strong>简体中文</strong></a>
+  </p>
+  <p>
+    <a href="https://github.com/deuxmille/fotoshelf-core/actions/workflows/ci.yml"><img src="https://github.com/deuxmille/fotoshelf-core/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
+    <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-248a3d.svg" alt="MIT License" /></a>
+    <img src="https://img.shields.io/badge/Rust-2021-b25000.svg" alt="Rust 2021" />
+    <a href="https://fotoshelf.com"><img src="https://img.shields.io/badge/Website-fotoshelf.com-0071e3.svg" alt="Website" /></a>
+  </p>
+  <p>
+    <a href="https://dl.fotoshelf.com/FotoShelf_0.9.9_x64-setup.exe"><strong>Download Free Windows GUI (v0.9.9)</strong></a>
+    &nbsp;&middot;&nbsp;
+    <a href="https://fotoshelf.com"><strong>Official Website</strong></a>
+    &nbsp;&middot;&nbsp;
+    <a href="https://fotoshelf.com/faq.html"><strong>FAQ &amp; Privacy</strong></a>
+  </p>
+</div>
 
-**Pure-Rust, zero-network, copy-only photo & video organizer engine powering [FotoShelf](https://fotoshelf.com).**
+---
 
-`fotoshelf-core` is the exact MIT-licensed Rust library crate (`organizer`, `metadata`, `geo`, `geopack`, `transfer`) and offline GeoPack database compiled directly into the [FotoShelf Windows Desktop App](https://fotoshelf.com/) (`v0.9.9+`).
+## Official Desktop GUI
 
-> **Want a native Windows Desktop GUI — or direct iPhone USB/Wi-Fi + iCloud dual-source backup?**
-> - Download **FotoShelf for Windows** at **[https://fotoshelf.com](https://fotoshelf.com)** ([中文官网](https://fotoshelf.com/zh/))
-> - The GUI **Local Folder Organizer** powered by this crate is **free forever with unlimited files** (no account, zero ads, no card needed) and also lets you test up to **100 iPhone & iCloud items free** before deciding on the `$9.9` / `¥29` one-time Pro Lifetime upgrade.
+`fotoshelf-core` is the open-source MIT Rust library and CLI engine. Prefer a point-and-click desktop app? The official **[FotoShelf Windows GUI](https://fotoshelf.com)** compiles this exact crate directly — and its **Local Folder Organizer** tab is **free forever with unlimited files** (no account, zero ads, no card required).
+
+[![FotoShelf Local Folder Organizer GUI (Free Forever)](docs/gui-organize-en.png)](https://fotoshelf.com)
+
+<p align="center"><sub><em>FotoShelf Desktop — Local Folder Organizer tab (powered by <code>fotoshelf-core</code>, free forever for PC folders, camera SD cards &amp; Android exports).</em></sub></p>
+
+<details>
+<summary>Preview: iPhone USB/Wi-Fi + iCloud Dual-Source Backup Tab (Free 100-item trial built into the same installer)</summary>
+<br />
+
+[![FotoShelf iPhone & iCloud Backup GUI](docs/gui-backup-en.png)](https://fotoshelf.com)
+
+<p align="center"><sub><em>Optional iPhone USB/Wi-Fi + iCloud dual-source backup tab — includes free real-library health scan and 100-item trial backup.</em></sub></p>
+</details>
 
 ---
 
 ## Edition Comparison
 
-| Edition | Interface & Scope | Offline Photo Organizer (`fotoshelf-core`) | iPhone USB/Wi-Fi + iCloud Dual-Source Merge | Price |
+| Edition | Interface &amp; Scope | Offline Photo Organizer (`fotoshelf-core`) | iPhone USB/Wi-Fi + iCloud Merge | Price |
 | :--- | :--- | :--- | :--- | :--- |
 | **`fotoshelf-core` (This Repo)** | Open-source MIT Rust library + CLI | Unlimited (SHA-256 dedup, EXIF/QuickTime dates, 29,078 offline cities, hardlink views) | Not included | **MIT Free** |
-| **[FotoShelf Desktop Free](https://fotoshelf.com)** | Native Windows 10/11 GUI (`27.3 MB`) | **Unlimited forever** (uses this exact MIT crate) | Free real-library health scan + **100-item trial backup** | **\$0 Forever** |
-| **[FotoShelf Pro Lifetime](https://fotoshelf.com/#pricing)** | Native Windows 10/11 GUI (2 PCs, offline after 1-time key check) | **Unlimited forever** | **Unlimited** iPhone USB/Wi-Fi + iCloud (.com & .cn) merge + album hardlinks | **\$9.9 / ¥29 One-Time** (Early Access) |
+| **[FotoShelf Desktop Free](https://fotoshelf.com)** | Native Windows 10/11 GUI (`27.3 MB`) | **Unlimited forever** (uses this exact MIT crate) | Free real-library health scan + **100-item trial backup** | **$0 Forever** |
+| **[FotoShelf Pro Lifetime](https://fotoshelf.com/#pricing)** | Native Windows 10/11 GUI (2 PCs, offline after 1-time key check) | **Unlimited forever** | **Unlimited** iPhone USB/Wi-Fi + iCloud (`.com` &amp; `.cn`) merge + album hardlinks | **$9.9** (¥29 Early Access / $19 regular) |
 
 ---
 
 ## Key Capabilities
 
-- **Strictly Copy-Only Safety**: Never deletes or edits user source directories. Atomic destination writes use temporary files renamed only after byte-for-byte verification.
-- **Byte-Level SHA-256 Deduplication**: Persistent `.fotoshelf_hash_cache.json` + exact content hashing prevents duplicate storage even across renamed files.
-- **True Capture Dates**: Extracts EXIF `DateTimeOriginal` / `CreateDate` (JPEG, HEIC, PNG, RAW) and QuickTime `mvhd` / `com.apple.quicktime.creationdate` UTC metadata with local timezone conversion (`.mov`, `.mp4`, `.m4v`, `.3gp`), syncing file modified time accurately.
-- **29,078 Offline Cities (`data/geopack.shgp`)**: Spatial polygon + grid lookup built from GeoNames (`CC-BY-4.0`), Natural Earth (Public Domain), and Unicode CLDR across 7 languages (`en`, `zh`, `ja`, `ko`, `fr`, `de`, `es`) — **zero online map or geocoding API calls**.
-- **Zero-Space Hardlink Views (NTFS / APFS)**: Organizes canonical files under `Photos/YYYY/YYYY-MM/` (or `YYYY-MM-DD`) and `Videos/`, then attaches `By_Location/` hard links (via `std::fs::hard_link`) without duplicating disk space.
+- **Strictly Copy-Only Safety**: Never deletes or edits user source directories. Atomic destination writes stage `.tmp` files and rename only after verified completion.
+- **Byte-Level SHA-256 Deduplication**: Persistent `.fotoshelf_hash_cache.json` plus content hashing prevents duplicate copies even across renamed files.
+- **True Capture Timestamps**: Extracts EXIF `DateTimeOriginal` / `CreateDate` (`JPEG`, `HEIC`, `PNG`, `RAW`) and QuickTime `mvhd` / `com.apple.quicktime.creationdate` UTC metadata with local timezone conversion (`.mov`, `.mp4`, `.m4v`, `.3gp`), accurately restoring capture mtimes.
+- **29,078 Offline Cities (`data/geopack.shgp`)**: Spatial polygon and grid reverse geocoding built from GeoNames (`CC-BY-4.0`), Natural Earth (Public Domain), and Unicode CLDR across 7 languages (`en`, `zh`, `ja`, `ko`, `fr`, `de`, `es`) with **zero online map or geocoding API calls**.
+- **Zero-Space Hardlink Views (NTFS / APFS)**: Organizes canonical originals under `Photos/YYYY/YYYY-MM/` (or `YYYY-MM-DD`) and `Videos/`, then attaches `By_Location/` hard links via `std::fs::hard_link` without consuming double disk space.
 
 ---
 
 ## Quick Start (CLI)
 
-Requires Rust (`stable` toolchain via [rustup](https://rustup.rs/)). Builds completely offline after dependency fetch:
+Requires Rust (`stable` toolchain via [rustup](https://rustup.rs/)). After fetching dependencies once, builds and runs completely offline:
 
 ```bash
 git clone https://github.com/deuxmille/fotoshelf-core.git
@@ -44,47 +75,67 @@ cargo run --release --bin fotoshelf -- geopack
 # Scan a messy folder or camera SD card (read-only preview)
 cargo run --release --bin fotoshelf -- scan "D:/Camera_SD_Backup"
 
-# Preview organization + offline city links without copying files
+# Preview organization + offline city hardlink views without writing files
 cargo run --release --bin fotoshelf -- organize "D:/Camera_SD_Backup" "D:/Photo_Library" --dry-run --location --en
 
-# Execute real copy-only organization (source remains 100% untouched)
+# Execute copy-only organization (source directory stays 100% untouched)
 cargo run --release --bin fotoshelf -- organize "D:/Camera_SD_Backup" "D:/Photo_Library" --location --en
+```
+
+---
+
+## Rust Library Usage
+
+```rust
+use fotoshelf_core::organizer::{self, OrganizeOptions};
+use std::collections::HashMap;
+use std::path::Path;
+
+fn main() -> Result<(), String> {
+    let opts = OrganizeOptions {
+        prefer_zh: false,
+        group_by_location: true,
+        hardlink_from_source: false,
+        ..OrganizeOptions::default()
+    };
+
+    let result = organizer::organize_with_options(
+        Path::new("D:/Camera_SD_Backup"),
+        Path::new("D:/Photo_Library"),
+        &opts,
+        &HashMap::new(),
+        |done, total, name| println!("[{done}/{total}] {name}"),
+    )?;
+
+    println!("Archived {} photos, {} videos ({} city hardlinks)", result.new_photos, result.new_videos, result.location_links);
+    Ok(())
+}
 ```
 
 ---
 
 ## Security & Zero-Network Audit Guide
 
-Skeptical users and security reviewers can verify every claim locally in seconds:
+Reviewers can independently verify every safety guarantee in seconds:
 
 1. **Zero Network Crates by Default**:
    ```bash
    cargo tree --edges normal
    ```
-   By default (`default = []`), `fotoshelf-core` depends on **zero** HTTP or async networking crates (`reqwest` is gated behind the opt-in `online-geopack` feature, disabled by default).
-2. **Scoped `fs::remove_*` Calls**:
-   Every `fs::remove_file` / `fs::remove_dir` / `fs::remove_dir_all` inside `src/organizer.rs` operates exclusively inside the **destination archive** (cleaning aborted `.tmp` partial copy files and atomically swapping temporary `By_Location/` rebuild directories or legacy cache files). The CLI enforces `hardlink_from_source: false` so user source directories are strictly read-only.
+   With `default = []`, `fotoshelf-core` compiles **zero** HTTP, TLS, or async runtime crates (`reqwest` is isolated behind the opt-in `online-geopack` feature, disabled by default).
+2. **Strictly Scoped `fs::remove_*` Calls**:
+   Every `fs::remove_file`, `fs::remove_dir`, or `fs::remove_dir_all` inside `src/organizer.rs` operates strictly inside the **destination archive** (cleaning aborted `.tmp` partial copies and atomically swapping temporary `By_Location/` rebuild folders or legacy cache files). Both the CLI (`hardlink_from_source: false`) and the desktop Local Folder Organizer treat user source directories as strictly read-only.
 3. **Public Ed25519 Key in `src/geopack.rs`**:
-   `GEOPACK_PUBLIC_KEY_HEX` is a public verification key used only to verify optional externally downloaded `.shgp` packs; no private signing key exists anywhere in this repository.
+   `GEOPACK_PUBLIC_KEY_HEX` is a public verification key used strictly to verify signatures on optional updated `.shgp` packs; no private key exists anywhere in this repository.
 
 ---
 
 ## Open-Core Architecture Boundary
 
-To fund long-term maintenance without ads, telemetry, or subscriptions, FotoShelf follows a clean Open-Core split:
+To sustain long-term development without ads, telemetry, or forced subscriptions, FotoShelf uses a strict Open-Core split:
 
-- **Open Source (MIT — `fotoshelf-core`)**: Core archive engine, metadata parser, SHA-256 deduplicator, GeoPack offline locator, NTFS/APFS hardlink organizer, and CLI.
-- **Commercial Desktop Product ([`fotoshelf.com`](https://fotoshelf.com))**: Depends directly on `fotoshelf-core` as its organizer engine and adds Windows Apple Driver recovery, direct iPhone `Photos.sqlite` + AFC USB/Wi-Fi streaming, China Mainland (`.com.cn`) & global iCloud merge, Tauri v2 desktop UI, and offline Ed25519 `FS2` machine licensing.
-
----
-
-## 中文简介
-
-`fotoshelf-core` 是 **[FotoShelf 桌面版](https://fotoshelf.com/zh/)** 底层正在直接使用的 **MIT 开源纯 Rust 本地整理引擎**（同源编译，非重写简化版）：
-
-- **零联网 / 零上传 / 只复制不删源图**：默认依赖树不含 `reqwest` / `hyper` / `rustls` / `tokio` 等任何网络库（可通过 `cargo tree --edges normal` 验证）。
-- **离线 29,078 城地理归档 + NTFS/APFS 硬链接**：内置 `data/geopack.shgp`（GeoNames `CC-BY-4.0` + Natural Earth 公共领域数据），按「年份/月份」「地区/城市」整理同一张原片只占 1 份空间。
-- **不想敲命令行？** 直接前往 **[fotoshelf.com/zh/](https://fotoshelf.com/zh/)** 下载 Windows 桌面端——「本地整理」页签永久免费、不限数量、免注册零广告，还能免费试备最多 100 项 iPhone / iCloud 原片。
+- **Open Source (MIT — `fotoshelf-core`)**: Core copy-only archive engine, EXIF/QuickTime metadata parser, SHA-256 deduplicator, embedded GeoPack offline geocoder, NTFS/APFS hardlink builder, and CLI.
+- **Commercial Desktop App ([`fotoshelf.com`](https://fotoshelf.com))**: Depends directly on `fotoshelf-core` and adds Windows Apple driver recovery, native iPhone `Photos.sqlite` + AFC USB/Wi-Fi streaming, Global &amp; China Mainland iCloud dual-source merge, the Tauri v2 desktop GUI, and offline Ed25519 `FS2` machine licensing.
 
 ---
 
