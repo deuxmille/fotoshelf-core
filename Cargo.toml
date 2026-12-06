@@ -1,0 +1,39 @@
+[package]
+name = "fotoshelf-core"
+version = "0.9.9"
+edition = "2021"
+license = "MIT"
+homepage = "https://fotoshelf.com"
+repository = "https://github.com/deuxmille/fotoshelf-core"
+readme = "README.md"
+keywords = ["photo", "organizer", "exif", "deduplication", "hardlink"]
+categories = ["command-line-utilities", "filesystem", "multimedia::images"]
+description = "Pure-Rust, zero-network, copy-only photo & video organizer core powering FotoShelf — SHA-256 dedup, EXIF/QuickTime dates, 29,000+ offline cities, and NTFS/APFS hardlinks."
+
+[lib]
+name = "fotoshelf_core"
+path = "src/lib.rs"
+
+[[bin]]
+name = "fotoshelf"
+path = "src/bin/fotoshelf.rs"
+
+[features]
+default = []
+online-geopack = ["dep:reqwest"]
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+hex = "0.4"
+chrono = { version = "0.4", features = ["serde"] }
+kamadak-exif = "0.5"
+walkdir = "2"
+dirs = "6"
+ed25519-dalek = "2"
+flate2 = "1"
+reqwest = { version = "0.12", default-features = false, features = ["rustls-tls", "rustls-tls-native-roots", "json"], optional = true }
+
+[dev-dependencies]
+tempfile = "3"

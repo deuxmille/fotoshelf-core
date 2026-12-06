@@ -1,0 +1,20 @@
+{
+  "version": "2026.12.0",
+  "builtAt": "2026-12-02T17:10:59Z",
+  "attribution": "GeoNames (CC-BY-4.0), Natural Earth (Public Domain), Unicode CLDR",
+  "langs": [
+    "en",
+    "zh",
+    "ja",
+    "ko",
+    "fr",
+    "de",
+    "es"
+  ],
+  "countryCount": 252,
+  "admin1Count": 4585,
+  "admin0Count": 240,
+  "cityCount": 29078,
+  "payloadSha256": "637eac78839d32ba7319581a51c6f602b01af8bfa45c9b06d78c2fd018dc445b",
+  "signatureHex": null
+}

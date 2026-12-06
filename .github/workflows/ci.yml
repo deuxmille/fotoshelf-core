@@ -1,0 +1,31 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Verify zero networking dependencies by default
+        shell: bash
+        run: |
+          cargo tree --edges normal | tee tree.txt
+          if grep -E '\b(reqwest|hyper|rustls|tokio|ureq)\b' tree.txt; then
+            echo "ERROR: Default build must contain zero networking crates"
+            exit 1
+          fi
+      - name: Run unit tests
+        run: cargo test --verbose
+      - name: Run CLI smoke checks
+        run: |
+          cargo run --bin fotoshelf -- --help
+          cargo run --bin fotoshelf -- geopack

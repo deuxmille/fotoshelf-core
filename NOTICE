@@ -1,0 +1,27 @@
+FotoShelf Core (`fotoshelf-core`) Open-Data Attributions
+========================================================
+
+This repository ships an embedded offline reverse-geocoding database
+(`data/geopack.shgp`, version 2026.12.0, 29,078 cities across 252 countries
+and 4,585 first-level administrative regions, payload SHA-256
+`637eac78839d32ba7319581a51c6f602b01af8bfa45c9b06d78c2fd018dc445b`).
+
+Built strictly from permissive open-license upstream sources:
+
+1. GeoNames (CC-BY-4.0)
+   - Datasets: `cities15000`, `admin1CodesASCII`, `countryInfo`, `alternateNamesV2`
+   - Website: https://www.geonames.org/
+   - License: https://creativecommons.org/licenses/by/4.0/
+
+2. Natural Earth (Public Domain)
+   - Datasets: `ne_50m_admin_0_countries`, `ne_10m_admin_1_states_provinces`
+   - Website: https://www.naturalearthdata.com/
+   - Terms: https://www.naturalearthdata.com/about/terms-of-use/
+
+3. Unicode CLDR (Unicode License v3)
+   - Dataset: Localized territory names (`en`, `zh`, `ja`, `ko`, `fr`, `de`, `es`)
+   - Website: https://cldr.unicode.org/
+   - License: https://www.unicode.org/license.txt
+
+All Rust source crates in default `cargo build` (including `fotoshelf-core`)
+are permissively licensed (MIT / Apache-2.0 / BSD / Zlib), with zero GPL or LGPL code.
