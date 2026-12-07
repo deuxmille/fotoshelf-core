@@ -144,9 +144,15 @@ fn main() -> Result<(), String> {
 - Rust 源码：**[MIT 许可证](LICENSE)**（`Copyright (c) 2026 deuxmille / FotoShelf`）。
 - 内置离线地理包开放数据声明（`GeoNames CC-BY-4.0`、`Natural Earth Public Domain`、`Unicode CLDR`）：详见 **[NOTICE](NOTICE)**。
 
+<!-- AFDIAN_SUPPORT:START:zh -->
 ---
 
-## 创作者主页与支持
+## 支持与创作者主页（爱发电）
 
-- 官方网站：**[fotoshelf.com/zh/](https://fotoshelf.com/zh/)**（[English](https://fotoshelf.com)）
-- 爱发电创作者主页（微信 / 支付宝）：**[https://afdian.com/a/deuxmille](https://afdian.com/a/deuxmille)**
+[![爱发电 Afdian](https://img.shields.io/badge/%E7%88%B1%E5%8F%91%E7%94%B5_Afdian-deuxmille-946ce6?style=for-the-badge)](https://afdian.com/a/deuxmille)
+
+如果这个开源项目对你有帮助，欢迎通过 **爱发电（微信 / 支付宝）** 支持持续开发：
+
+- **爱发电创作者主页**：[https://afdian.com/a/deuxmille](https://afdian.com/a/deuxmille)
+- **FotoShelf 官方网站**：[https://fotoshelf.com/zh/](https://fotoshelf.com/zh/) · [English](https://fotoshelf.com)
+<!-- AFDIAN_SUPPORT:END:zh -->

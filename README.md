@@ -144,9 +144,15 @@ To sustain long-term development without ads, telemetry, or forced subscriptions
 - Rust source code: **[MIT License](LICENSE)** (`Copyright (c) 2026 deuxmille / FotoShelf`).
 - Embedded GeoPack open-data attribution (`GeoNames CC-BY-4.0`, `Natural Earth Public Domain`, `Unicode CLDR`): see **[NOTICE](NOTICE)**.
 
+<!-- AFDIAN_SUPPORT:START:en -->
 ---
 
-## Creator & Support
+## Support & Creator (爱发电)
 
-- Official Website: **[fotoshelf.com](https://fotoshelf.com)** ([中文官网](https://fotoshelf.com/zh/))
-- Afdian (爱发电创作者主页): **[https://afdian.com/a/deuxmille](https://afdian.com/a/deuxmille)**
+[![Afdian 爱发电](https://img.shields.io/badge/Afdian_%E7%88%B1%E5%8F%91%E7%94%B5-deuxmille-946ce6?style=for-the-badge)](https://afdian.com/a/deuxmille)
+
+If you find this project helpful, you can support ongoing development ("buy me some token") via **Afdian (爱发电 · WeChat Pay / Alipay)**:
+
+- **Afdian Creator Page (爱发电创作者主页)**: [https://afdian.com/a/deuxmille](https://afdian.com/a/deuxmille)
+- **FotoShelf Official Website**: [https://fotoshelf.com](https://fotoshelf.com) · [中文官网](https://fotoshelf.com/zh/)
+<!-- AFDIAN_SUPPORT:END:en -->
