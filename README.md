@@ -143,3 +143,10 @@ To sustain long-term development without ads, telemetry, or forced subscriptions
 
 - Rust source code: **[MIT License](LICENSE)** (`Copyright (c) 2026 deuxmille / FotoShelf`).
 - Embedded GeoPack open-data attribution (`GeoNames CC-BY-4.0`, `Natural Earth Public Domain`, `Unicode CLDR`): see **[NOTICE](NOTICE)**.
+
+---
+
+## Creator & Support
+
+- Official Website: **[fotoshelf.com](https://fotoshelf.com)** ([中文官网](https://fotoshelf.com/zh/))
+- Afdian (爱发电创作者主页): **[https://afdian.com/a/deuxmille](https://afdian.com/a/deuxmille)**

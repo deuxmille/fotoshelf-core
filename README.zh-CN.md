@@ -143,3 +143,10 @@ fn main() -> Result<(), String> {
 
 - Rust 源码：**[MIT 许可证](LICENSE)**（`Copyright (c) 2026 deuxmille / FotoShelf`）。
 - 内置离线地理包开放数据声明（`GeoNames CC-BY-4.0`、`Natural Earth Public Domain`、`Unicode CLDR`）：详见 **[NOTICE](NOTICE)**。
+
+---
+
+## 创作者主页与支持
+
+- 官方网站：**[fotoshelf.com/zh/](https://fotoshelf.com/zh/)**（[English](https://fotoshelf.com)）
+- 爱发电创作者主页（微信 / 支付宝）：**[https://afdian.com/a/deuxmille](https://afdian.com/a/deuxmille)**
