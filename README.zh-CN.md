@@ -10,6 +10,7 @@
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-248a3d.svg" alt="MIT License" /></a>
     <img src="https://img.shields.io/badge/Rust-2021-b25000.svg" alt="Rust 2021" />
     <a href="https://fotoshelf.com/zh/"><img src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87%E5%AE%98%E7%BD%91-fotoshelf.com%2Fzh-0071e3.svg" alt="中文官网" /></a>
+    <a href="https://afdian.com/a/deuxmille"><img src="https://img.shields.io/badge/%E7%88%B1%E5%8F%91%E7%94%B5_Afdian-deuxmille-946ce6.svg" alt="爱发电" /></a>
   </p>
   <p>
     <a href="https://dl.fotoshelf.com/FotoShelf_0.9.9_x64-setup.exe"><strong>免费下载 Windows 桌面版 (v0.9.9)</strong></a>

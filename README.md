@@ -10,6 +10,7 @@
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-248a3d.svg" alt="MIT License" /></a>
     <img src="https://img.shields.io/badge/Rust-2021-b25000.svg" alt="Rust 2021" />
     <a href="https://fotoshelf.com"><img src="https://img.shields.io/badge/Website-fotoshelf.com-0071e3.svg" alt="Website" /></a>
+    <a href="https://afdian.com/a/deuxmille"><img src="https://img.shields.io/badge/Afdian_%E7%88%B1%E5%8F%91%E7%94%B5-deuxmille-946ce6.svg" alt="Afdian" /></a>
   </p>
   <p>
     <a href="https://dl.fotoshelf.com/FotoShelf_0.9.9_x64-setup.exe"><strong>Download Free Windows GUI (v0.9.9)</strong></a>
