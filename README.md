@@ -144,6 +144,13 @@ To sustain long-term development without ads, telemetry, or forced subscriptions
 - Rust source code: **[MIT License](LICENSE)** (`Copyright (c) 2026 deuxmille / FotoShelf`).
 - Embedded GeoPack open-data attribution (`GeoNames CC-BY-4.0`, `Natural Earth Public Domain`, `Unicode CLDR`): see **[NOTICE](NOTICE)**.
 
+---
+
+## More Open-Source Projects by `deuxmille`
+
+- **[`grepos`](https://github.com/deuxmille/grepos)** *(Node.js, MIT)* — Zero-server `.mailbox/` workflow CLI, native Antigravity hooks, Sidecar auto-wakeup, and `ProgressGate` for multi-repo Gemini Desktop + Antigravity orchestration.
+- **[`gdrive-research-hub`](https://github.com/deuxmille/gdrive-research-hub)** *(Python, MIT)* — Zero-API-cost personal research hub curating local PKM & multi-source intel into lossless Google Docs + media for Gemini App & NotebookLM.
+
 <!-- AFDIAN_SUPPORT:START:en -->
 ---
 

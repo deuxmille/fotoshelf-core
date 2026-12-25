@@ -144,6 +144,13 @@ fn main() -> Result<(), String> {
 - Rust 源码：**[MIT 许可证](LICENSE)**（`Copyright (c) 2026 deuxmille / FotoShelf`）。
 - 内置离线地理包开放数据声明（`GeoNames CC-BY-4.0`、`Natural Earth Public Domain`、`Unicode CLDR`）：详见 **[NOTICE](NOTICE)**。
 
+---
+
+## 作者更多开源项目（`deuxmille`）
+
+- **[`grepos`](https://github.com/deuxmille/grepos)** *（Node.js · MIT）* —— 零服务端 `.mailbox/` 多仓库异步研发工作流 CLI、Antigravity 原生钩子、Sidecar 自动唤醒与 `ProgressGate` 熔断器。
+- **[`gdrive-research-hub`](https://github.com/deuxmille/gdrive-research-hub)** *（Python · MIT）* —— 零 API 费个人研究库：将本地 Obsidian/Markdown 笔记与多源情报无损编译为 Google Docs + 原图供 Gemini App 与 NotebookLM 协同研究。
+
 <!-- AFDIAN_SUPPORT:START:zh -->
 ---
 
